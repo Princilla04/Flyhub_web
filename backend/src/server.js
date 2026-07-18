@@ -2,7 +2,7 @@ import 'dotenv/config'
 import mongoose from 'mongoose'
 import app from './app.js'
 
-const port = process.env.PORT || 5000
+const port = process.env.PORT || 5050
 
 if (!process.env.MONGODB_URI) {
   throw new Error('MONGODB_URI is missing from backend/.env')

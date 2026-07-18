@@ -7,9 +7,9 @@ function TermsAndConditions({ onClose }) {
           <button className="rounded-lg bg-slate-100 px-3 py-1.5 font-bold text-slate-700 hover:bg-slate-200" type="button" onClick={onClose}>Close</button>
         </div>
         <div className="mt-6 space-y-4 leading-7 text-slate-600">
-          <p>By registering with Flyhub, you confirm that the information and documents you provide are accurate and that you are authorised to use them.</p>
+          <p>By registering on the platform, you confirm that the information and documents you provide are accurate and that you are authorised to use them.</p>
           <p>Buyers and sellers must use the platform lawfully. Fraudulent listings, false documents, misuse of drone services, and activity that violates Indian law are prohibited.</p>
-          <p>Flyhub may review, suspend, or remove accounts and listings that breach these terms. Service availability may change as the platform develops.</p>
+          <p>The platform administrator may review, suspend, or remove accounts and listings that breach these terms. Service availability may change as the platform develops.</p>
         </div>
       </section>
     </div>

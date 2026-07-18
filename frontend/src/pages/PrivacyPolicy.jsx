@@ -7,9 +7,9 @@ function PrivacyPolicy({ onClose }) {
           <button className="rounded-lg bg-slate-100 px-3 py-1.5 font-bold text-slate-700 hover:bg-slate-200" type="button" onClick={onClose}>Close</button>
         </div>
         <div className="mt-6 space-y-4 leading-7 text-slate-600">
-          <p>Flyhub collects registration details, verified email addresses, addresses or pickup locations, and seller business documents to operate and secure the platform.</p>
+          <p>The platform collects registration details, verified email addresses, addresses or pickup locations, optional latitude and longitude coordinates derived from those locations, and seller business documents to operate and secure the marketplace.</p>
           <p>Sensitive seller banking and identity documents are not included in public user API responses. Information may be processed by infrastructure and email providers required to deliver the service.</p>
-          <p>Users may contact Flyhub to request access, correction, or deletion of their information, subject to legal and operational requirements.</p>
+          <p>Users may contact the platform administrator to request access, correction, or deletion of their information, subject to legal and operational requirements.</p>
         </div>
       </section>
     </div>
